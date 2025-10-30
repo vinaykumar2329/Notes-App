@@ -1,0 +1,4 @@
+@import "tailwindcss";
+#cardcontainer::-webkit-scrollbar{
+    display:none
+}
